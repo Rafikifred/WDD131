@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Review Submitted</title>
-  <meta name="description" content="Confirmation page for product review form.">
-  <meta name="author" content="RAFIKI FRED">
-  <link rel="stylesheet" href="styles/form.css">
+  <title>Review Confirmation – WDD 131 – Rafiki Fred</title>
+  <meta name="description" content="WDD 131 – Product Review confirmation page for Rafiki Fred. Displays review submission success and localStorage counter.">
+  <link rel="stylesheet" href="styles/review.css">
   <script src="scripts/review.js" defer></script>
 </head>
 <body>
   <header>
-    <h1>Thank You for Your Review!</h1>
+    <h1>Thank You!</h1>
   </header>
 
   <main>
-    <p>Your review has been submitted successfully ✅</p>
-    <p>Total Reviews Submitted: <span id="reviewCount"></span></p>
-    <a href="form.html">Submit Another Review</a>
+    <p>Your product review has been successfully submitted.</p>
+    <div class="counter-box">
+      You have submitted <span id="reviewCount">0</span> review(s).
+    </div>
+    <br>
+    <a href="form.html" class="button">Submit Another Review</a>
   </main>
 
   <footer>
-    <p>&copy; <span id="currentyear"></span> RAFIKI FRED</p>
+    <p>&copy; <span id="year"></span> Rafiki Fred</p>
     <p id="lastModified"></p>
   </footer>
 </body>

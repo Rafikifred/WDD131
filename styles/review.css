@@ -1,0 +1,131 @@
+/* ---------------------------
+   Global Reset & Variables
+---------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #004d4d;   /* dark teal for contrast */
+  --secondary-color: #f5fafa; /* light background */
+  --accent-color: #022b3a;    /* deep blue */
+  --text-color: #111;
+  --font-main: "Roboto", sans-serif;
+}
+
+/* ---------------------------
+   Page Layout
+---------------------------- */
+body {
+  font-family: var(--font-main);
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+}
+
+header,
+footer {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+main {
+  flex: 1;
+  max-width: 700px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ---------------------------
+   Confirmation Message
+---------------------------- */
+h1 {
+  color: var(--primary-color);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ---------------------------
+   Review Counter Display
+---------------------------- */
+.counter-box {
+  background-color: var(--secondary-color);
+  border: 2px solid var(--primary-color);
+  border-radius: 8px;
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.counter-box span {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}
+
+/* ---------------------------
+   Back to Home Button
+---------------------------- */
+a.button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.5rem;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+a.button:hover {
+  background-color: var(--accent-color);
+  transform: scale(1.05);
+}
+
+/* ---------------------------
+   Footer
+---------------------------- */
+footer p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+/* ---------------------------
+   Responsive Design
+---------------------------- */
+@media (max-width: 600px) {
+  main {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .counter-box {
+    padding: 0.8rem 1rem;
+  }
+}

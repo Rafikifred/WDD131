@@ -3,67 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Review Form</title>
-  <meta name="description" content="WDD 131 - Product Review Form for practicing forms, validation, and localStorage.">
-  <meta name="author" content="RAFIKI FRED">
+  <title>WDD 131 – Product Review Form – Rafiki Fred</title>
+  <meta name="description" content="WDD 131 – Dynamic Web Fundamentals | Product Review Form by Rafiki Fred. Submit product reviews dynamically populated by JavaScript and tracked with localStorage.">
+  <meta name="author" content="Rafiki Fred">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- CSS -->
   <link rel="stylesheet" href="styles/form.css">
+
+  <!-- JS -->
   <script src="scripts/form.js" defer></script>
 </head>
 <body>
   <header>
-    <h1>Product Review</h1>
+    <h1>Product Review Form</h1>
+    <p>Please share your feedback about our products below.</p>
   </header>
 
   <main>
     <form method="get" action="review.html">
       
-      <!-- Product Name -->
-      <label for="product">Product Name <span class="required">*</span></label>
-      <select id="product" name="product" required>
-        <option value="" disabled selected>Select a Product ...</option>
-        <!-- JS will populate options here -->
+      <!-- Product Selection -->
+      <label for="productName">Product Name <span class="required">*</span></label>
+      <select id="productName" name="productName" required>
+        <option value="" disabled selected>Select a Product...</option>
       </select>
 
       <!-- Rating -->
       <fieldset>
         <legend>Overall Rating <span class="required">*</span></legend>
-        <label><input type="radio" name="rating" value="1" required> 1 ☆</label>
-        <label><input type="radio" name="rating" value="2"> 2 ☆☆</label>
-        <label><input type="radio" name="rating" value="3"> 3 ☆☆☆</label>
-        <label><input type="radio" name="rating" value="4"> 4 ☆☆☆☆</label>
-        <label><input type="radio" name="rating" value="5"> 5 ☆☆☆☆☆</label>
+        <label><input type="radio" name="rating" id="rate1" value="1" required> ☆</label>
+        <label><input type="radio" name="rating" id="rate2" value="2"> ☆☆</label>
+        <label><input type="radio" name="rating" id="rate3" value="3"> ☆☆☆</label>
+        <label><input type="radio" name="rating" id="rate4" value="4"> ☆☆☆☆</label>
+        <label><input type="radio" name="rating" id="rate5" value="5"> ☆☆☆☆☆</label>
       </fieldset>
 
-      <!-- Date Installed -->
+      <!-- Installation Date -->
       <label for="installDate">Date of Installation <span class="required">*</span></label>
       <input type="date" id="installDate" name="installDate" required>
 
-      <!-- Features -->
+      <!-- Useful Features -->
       <fieldset>
         <legend>Useful Features (check all that apply)</legend>
-        <label><input type="checkbox" id="feature1" name="features" value="Durability"> Durability</label>
-        <label><input type="checkbox" id="feature2" name="features" value="Design"> Design</label>
-        <label><input type="checkbox" id="feature3" name="features" value="Performance"> Performance</label>
-        <label><input type="checkbox" id="feature4" name="features" value="Warranty"> Warranty</label>
+        <label><input type="checkbox" id="feature1" name="feature1" value="Durability"> Durability</label><br>
+        <label><input type="checkbox" id="feature2" name="feature2" value="Ease of Use"> Ease of Use</label><br>
+        <label><input type="checkbox" id="feature3" name="feature3" value="Design"> Design</label><br>
+        <label><input type="checkbox" id="feature4" name="feature4" value="Performance"> Performance</label>
       </fieldset>
 
       <!-- Written Review -->
-      <label for="reviewText">Written Review</label>
-      <textarea id="reviewText" name="reviewText" rows="5"></textarea>
+      <label for="reviewText">Written Review (optional)</label>
+      <textarea id="reviewText" name="reviewText" placeholder="Share your experience..."></textarea>
 
       <!-- User Name -->
-      <label for="username">Your Name</label>
-      <input type="text" id="username" name="username">
+      <label for="userName">Your Name (optional)</label>
+      <input type="text" id="userName" name="userName" placeholder="Enter your name">
 
-      <!-- Submit -->
+      <!-- Submit Button -->
       <input type="submit" value="Submit Review">
     </form>
   </main>
 
   <footer>
-    <p>&copy; <span id="currentyear"></span> RAFIKI FRED</p>
+    <p>&copy; <span id="year"></span> Rafiki Fred | WDD 131</p>
     <p id="lastModified"></p>
   </footer>
 </body>
