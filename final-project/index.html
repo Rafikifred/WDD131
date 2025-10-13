@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health Tracker – Home | WDD131 – Rafiki Fred</title>
+  <meta name="description" content="Health Tracker helps you build daily healthy habits. Track water, steps, and sleep with a simple, responsive tool. Built by Rafiki Fred." />
+  <meta name="author" content="Rafiki Fred" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/home.css" />
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+    <a class="brand" href="index.html">
+      <img src="images/logo.webp" alt="" width="36" height="36" />
+      <span>Health Tracker</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle theme">🌓</button>
+  </header>
+
+  <main>
+    <!-- Hero (srcset + lazy) -->
+    <section class="hero">
+      <picture>
+        <source srcset="images/hero-large.webp" media="(min-width: 1000px)" type="image/webp" />
+        <source srcset="images/hero-medium.webp media="(min-width: 600px)" type="image/webp" />
+        <img src="images/hero-small.webp" alt="Healthy lifestyle illustration" loading="lazy" width="1200" height="550" />
+      </picture>
+      <div class="hero-text">
+        <h1>Build habits that stick</h1>
+        <p>Simple daily tracking for water, steps, and sleep—on any device.</p>
+        <a class="btn" href="tracker.html">Start Tracking</a>
+      </div>
+    </section>
+
+    <!-- Articles rendered from JS array -->
+    <section class="container">
+      <h2>Wellness Highlights</h2>
+      <div id="articles" class="grid"></div>
+    </section>
+
+    <!-- CTA strip -->
+    <section class="cta">
+      <h2>Your health, your data</h2>
+      <p>We store entries in your browser using localStorage. You stay in control.</p>
+      <a class="btn-outline" href="contact.html">Contact Us</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Rafiki Fred • WDD131</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html" class="foot-link">References</a></p>
+  </footer>
+</body>
+</html>

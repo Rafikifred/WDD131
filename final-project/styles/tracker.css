@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto&display=swap');
+
+:root {
+  --primary: #2ecc71;
+  --secondary: #3498db;
+  --accent: #f39c12;
+  --text: #222;
+  --white: #fff;
+  --light-bg: #f4f4f4;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: url('../images/tracker-bg.jpg') no-repeat center center/cover;
+  background-attachment: fixed;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(90deg, var(--secondary), var(--primary));
+  color: var(--white);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 0.8rem;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  text-align: center;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+form input, form button {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: var(--secondary);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+form button:hover {
+  background: var(--primary);
+}
+
+.filters {
+  text-align: center;
+  margin-top: 1.2rem;
+}
+
+.filters button {
+  background: var(--primary);
+  border: none;
+  padding: 0.6rem 1rem;
+  color: #fff;
+  border-radius: 5px;
+  margin: 0.3rem;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: var(--accent);
+}
+
+.entries, .stats {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background: var(--secondary);
+  color: var(--white);
+  padding: 1rem;
+  margin-top: 2rem;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health Tracker – Contact | WDD131 – Rafiki Fred</title>
+  <meta name="description" content="Contact the Health Tracker team. Accessible form with validation and localStorage review counter." />
+  <meta name="author" content="Rafiki Fred" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/contact.css" />
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/form.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+    <a class="brand" href="index.html">
+      <img src="images/logo.webp" alt="" width="36" height="36" />
+      <span>Health Tracker</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a href="index.html">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle theme">🌓</button>
+  </header>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+    <form method="get" action="references.html" class="card">
+      <label for="topic">Topic <span class="req">*</span></label>
+      <select id="topic" name="topic" required>
+        <option value="" disabled selected>Select a topic...</option>
+      </select>
+
+      <fieldset>
+        <legend>Overall Site Rating <span class="req">*</span></legend>
+        <label><input type="radio" name="rating" value="1" required /> ☆</label>
+        <label><input type="radio" name="rating" value="2" /> ☆☆</label>
+        <label><input type="radio" name="rating" value="3" /> ☆☆☆</label>
+        <label><input type="radio" name="rating" value="4" /> ☆☆☆☆</label>
+        <label><input type="radio" name="rating" value="5" /> ☆☆☆☆☆</label>
+      </fieldset>
+
+      <label for="message">Message (optional)</label>
+      <textarea id="message" name="message" placeholder="How can we help?"></textarea>
+
+      <label for="name">Your Name (optional)</label>
+      <input id="name" name="name" type="text" placeholder="Jane Doe" />
+
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Rafiki Fred • WDD131</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html" class="foot-link">References</a></p>
+  </footer>
+</body>
+</html>

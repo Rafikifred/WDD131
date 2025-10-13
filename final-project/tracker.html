@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health Tracker – Tracker | WDD131 – Rafiki Fred</title>
+  <meta name="description" content="Track your daily water, steps, and sleep. Data saved in your browser with localStorage." />
+  <meta name="author" content="Rafiki Fred" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tracker.css" />
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/tracker.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+    <a class="brand" href="index.html">
+      <img src="images/logo.webp" alt="" width="36" height="36" />
+      <span>Health Tracker</span>
+    </a>
+    <nav id="primary-nav" class="nav">
+      <a href="index.html">Home</a>
+      <a href="tracker.html" aria-current="page">Tracker</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle theme">🌓</button>
+  </header>
+
+  <main class="container">
+    <h1>Daily Habit Tracker</h1>
+
+    <form id="entryForm" class="card" autocomplete="on">
+      <div class="grid-2">
+        <label for="date">Date <span class="req">*</span></label>
+        <input type="date" id="date" name="date" required />
+
+        <label for="water">Water (cups) <span class="req">*</span></label>
+        <input type="number" id="water" name="water" min="0" step="1" required />
+
+        <label for="steps">Steps <span class="req">*</span></label>
+        <input type="number" id="steps" name="steps" min="0" step="1" required />
+
+        <label for="sleep">Sleep (hours) <span class="req">*</span></label>
+        <input type="number" id="sleep" name="sleep" min="0" step="0.1" required />
+      </div>
+      <button class="btn" type="submit">Add Entry</button>
+    </form>
+
+    <section class="filters">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="last7">Last 7 days</button>
+      <button class="chip" data-filter="greatSleep">Sleep ≥ 7h</button>
+      <button class="chip" data-filter="waterGoal">Water ≥ 8 cups</button>
+    </section>
+
+    <section>
+      <h2>Your Entries</h2>
+      <div id="entries" class="grid"></div>
+    </section>
+
+    <section class="stats card">
+      <h2>Stats</h2>
+      <div class="grid-3" id="stats">
+        <!-- Filled by JS -->
+      </div>
+      <div class="flex gap">
+        <button id="exportBtn" class="btn-outline">Export JSON</button>
+        <button id="clearBtn" class="btn-danger">Clear All</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Rafiki Fred • WDD131</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html" class="foot-link">References</a></p>
+  </footer>
+</body>
+</html>
